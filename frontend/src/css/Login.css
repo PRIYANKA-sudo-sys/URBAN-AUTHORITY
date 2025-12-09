@@ -1,0 +1,127 @@
+/* Background styling */
+/* body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #9013fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+  } */
+  
+  /* Glassmorphism container */
+  .auth-wrapper {
+    background: rgba(255, 255, 255, 0.2); /* Transparent background */
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37); /* Shadow effect */
+    backdrop-filter: blur(8px); /* Frosted glass blur */
+    -webkit-backdrop-filter: blur(8px); /* Safari compatibility */
+    border: 1px solid rgba(255, 255, 255, 0.18); /* Subtle border */
+    padding: 30px;
+    max-width: 400px;
+    width: 90%;
+    animation: fadeIn 0.6s ease-in-out;
+  }
+  
+  /* Form container */
+  .auth-inner {
+    width: 100%;
+  }
+  
+  h3 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Input fields */
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 5px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.1); /* Transparent background */
+    color: #fff;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .form-control:focus {
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+    outline: none;
+  }
+  
+  /* Button styling */
+  .btn-primary {
+    background-color: rgba(255, 255, 255, 0.3); /* Transparent button */
+    border: none;
+    padding: 12px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+  }
+  
+  .btn-primary:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    transform: scale(1.05); /* Button scale on hover */
+  }
+  
+  .btn-primary:active {
+    background-color: rgba(255, 255, 255, 0.6);
+    box-shadow: inset 0 4px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Checkbox styling */
+  .form-check-label {
+    margin-left: 5px;
+    font-size: 14px;
+    color: #fff;
+  }
+  
+  /* Forgot password link */
+  .forgot-password a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  .forgot-password a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .auth-wrapper {
+      padding: 20px;
+    }
+  
+    h3 {
+      font-size: 20px;
+    }
+  
+    .btn-primary {
+      font-size: 14px;
+    }
+  }

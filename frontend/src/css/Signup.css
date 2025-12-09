@@ -1,0 +1,117 @@
+/* General styling for the entire page */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+  }
+  
+  /* Styling for the form container */
+  .auth-inner {
+    max-width: 400px;
+    width: 100%;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+  }
+  
+  /* Hover effect for the form container */
+  .auth-inner:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Title style */
+  h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  /* Label styles */
+  label {
+    font-size: 14px;
+    color: #555;
+    font-weight: 500;
+  }
+  
+  /* Input field styles */
+  input.form-control {
+    height: 40px;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  /* Input field focus effect */
+  input.form-control:focus {
+    border-color: #0072ff;
+    box-shadow: 0 0 5px rgba(0, 114, 255, 0.5);
+  }
+  
+  /* Button style */
+  button.btn-primary {
+    background-color: #0072ff;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+  }
+  
+  /* Button hover effect */
+  button.btn-primary:hover {
+    background-color: #005bb5;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Link to login page */
+  .forgot-password a {
+    color: #0072ff;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  /* Link hover effect */
+  .forgot-password a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Additional responsive styles */
+  @media (max-width: 768px) {
+    .auth-wrapper {
+      padding: 10px;
+    }
+  
+    .auth-inner {
+      width: 100%;
+      padding: 20px;
+    }
+  
+    h3 {
+      font-size: 20px;
+    }
+  
+    input.form-control {
+      font-size: 14px;
+    }
+  
+    button.btn-primary {
+      font-size: 14px;
+      padding: 10px;
+    }
+  }

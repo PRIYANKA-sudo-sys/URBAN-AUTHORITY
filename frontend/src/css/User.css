@@ -1,0 +1,133 @@
+User.css
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5dc; /* Beige background */
+  }
+  
+  /* Container for the entire layout */
+  .box {
+    padding: 2rem;
+    height: 100vh;
+    overflow: auto;
+    background: linear-gradient(135deg, #ffffff, #fff8dc);
+  }
+  
+  /* Sidebar Buttons */
+  button {
+    background-color: #41d6ff; /* SaddleBrown */
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+    margin-bottom: 10px; /* Space between buttons */
+  }
+  
+  button:hover {
+    background-color: #41d6ff;
+    transform: scale(1.05);
+  }
+  
+  /* Typography Styling */
+  h4 {
+    color: #5f371a; /* Dark SaddleBrown */
+    font-weight: bold;
+  }
+  
+  h6 {
+    color: #8b4513;
+    font-weight: bold;
+  }
+  
+  /* Table Styles */
+  .table-container {
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .table th {
+    background-color: #8b4513;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .table td {
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .table-row:hover {
+    background-color: #f5deb3; /* Wheat row highlight */
+  }
+  
+  /* Dialog Styles */
+  .dialog-title {
+    background-color: #41d6ff;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .dialog-actions button {
+    background-color: #41d6ff;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dialog-actions button:hover {
+    background-color: #e095dc;
+  }
+  
+  /* Grid layout adjustments */
+  .grid-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start; /* Align all items to the left */
+  }
+  
+  .grid-item {
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* TextField Customization */
+  .text-field {
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .text-field input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .text-field label {
+    color: #8b4513;
+  }
+  
+  .text-field input:focus {
+    outline: none;
+    border-color: #8b4513;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .grid-container {
+      align-items: center; /* Center buttons on small screens */
+    }
+  
+    button {
+      width: 100%;
+    }
+  }
+  
